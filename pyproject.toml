@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77.0.3", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-action-audit"
+version = "0.1.0"
+description = "Check synthetic external action records against explicit one-use approval rules offline"
+requires-python = ">=3.9"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+agent-action-audit = "action_audit.cli:main"
+
+[tool.setuptools]
+packages = ["action_audit"]

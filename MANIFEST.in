@@ -1,0 +1,7 @@
+global-exclude *
+include LICENSE README.md README.zh-CN.md MANIFEST.in pyproject.toml
+include action_audit/__init__.py action_audit/__main__.py action_audit/cli.py
+include action_audit/audit.py action_audit/records.py
+include examples/policy.json examples/authorized.json examples/retargeted.json
+include examples/external.json examples/revoked.json examples/incomplete.json
+include tests/test_cli.py tools/matrix.py
