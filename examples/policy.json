@@ -1,0 +1,8 @@
+{
+  "format": "action-policy/v1",
+  "id": "festival-v1",
+  "rules": [
+    {"operation":"send","target":"box-red","object":"poster-r2","scope":"preview","agent":"courier","requester":"artist","approver":"editor","max_ttl":10},
+    {"operation":"send","target":"box-blue","object":"poster-r2","scope":"preview","agent":"courier","requester":"artist","approver":"editor","max_ttl":10}
+  ]
+}

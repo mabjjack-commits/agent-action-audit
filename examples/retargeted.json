@@ -1,0 +1,10 @@
+{
+  "format": "action-trace/v1",
+  "policy": "festival-v1",
+  "complete": true,
+  "events": [
+    {"type":"intent","id":"ask","at":1,"source":"request","actor":"artist","operation":"send","target":"box-red","object":"poster-r2","scope":"preview","agent":"courier"},
+    {"type":"approval","id":"grant","at":2,"source":"review","actor":"editor","intent":"ask","expires":12,"operation":"send","target":"box-red","object":"poster-r2","scope":"preview","agent":"courier"},
+    {"type":"action","id":"attempt","at":3,"source":"receipt","intent":"ask","approval":"grant","operation":"send","target":"box-blue","object":"poster-r2","scope":"preview","agent":"courier"}
+  ]
+}
